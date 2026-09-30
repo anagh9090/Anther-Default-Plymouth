@@ -9,7 +9,7 @@ If your want to make your own system/OS like AntherOS, run these commands **Note
 sudo apt install plymouth plymouth-themes
 sudo apt install initramfs-tools git
 ```
-
+### Codeblock to paste in terminal and run (not in a script file)
 ```
 cat << EOF > install_plymouth.sh
 #!/bin/bash
